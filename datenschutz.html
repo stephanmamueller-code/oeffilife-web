@@ -28,7 +28,7 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 <header><div><svg width="42" height="42" viewBox="-190 -195 380 390" aria-hidden="true"><path d="M-39,-169H39A47.5,47.5 0 0 0 39,-145H-39A47.5,47.5 0 0 0 -39,-169Z" fill="#F2C230"/><circle cx="-85" cy="-157" r="33" fill="#F2C230"/><circle cx="85" cy="-157" r="33" fill="#F2C230"/><ellipse cy="41" rx="132" ry="122" fill="none" stroke="#fff" stroke-width="54"/></svg><span>Öffi<b>Life</b></span></div></header>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="m">Für die Android-App ÖffiLife (de.stephan.oeffilife) und diese Internetseite. Stand: 31. Dezember 2026, App-Version 1.36.0</p>
+<p class="m">Für die Android-App ÖffiLife (de.stephan.oeffilife) und diese Internetseite. Stand: 31. Dezember 2026, App-Version 1.38.0</p>
 <section>
 <h2>Kurz gesagt</h2>
 <p>ÖffiLife hat keinen eigenen Server, kein Benutzerkonto, keine Werbung und keine Auswertung des Nutzungsverhaltens. Der Entwickler bekommt keine Daten von dir, außer du schickst ihm selbst eine Nachricht. Es werden keine Daten verkauft.</p>
@@ -58,6 +58,8 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 <p>Jeder dieser Dienste erfährt technisch bedingt deine IP-Adresse, die Uhrzeit und dass die Anfrage von ÖffiLife kommt. Alle Verbindungen sind verschlüsselt (HTTPS).</p>
 <dl>
 <div><dt>Transitous (Fahrplan, Suche, Adressen)</dt><dd>Bekommt deine Sucheingaben, Start und Ziel (auch Adressen wie dein Zuhause, als Koordinaten), den Standort wie oben beschrieben und die abgefragten Haltestellen und Fahrten. Transitous speichert Anfragen mit IP-Adresse nach eigenen Angaben bis zu 2 Tage. <a href="https://transitous.org/privacy/">Datenschutz bei Transitous</a></dd></div>
+<div><dt>Open-Meteo (Wetter bei der Ankunft)</dt><dd>Bekommt den Zielort einer geöffneten Verbindung, gerundet auf etwa einen Kilometer, und die Stunde der Ankunft. Dabei wird deine IP-Adresse übertragen. Open-Meteo löscht seine Protokolle nach eigenen Angaben nach 90 Tagen. Ausschalten kannst du das Wetter unter Einstellungen → Ansicht. <a href="https://open-meteo.com/en/terms">Bedingungen und Datenschutz bei Open-Meteo</a></dd></div>
+<div><dt>Overpass-Server (Lokale „Vor Ort“)</dt><dd>Nur wenn du „Vor Ort“ antippst, bekommt ein freier Server mit OpenStreetMap-Daten die Lage deiner Ankunftshaltestelle, nie deine Adresse oder deinen Standort. Dabei wird deine IP-Adresse übertragen. Gefragt wird ovp.dresel.systems, und wenn der nicht antwortet, overpass.private.coffee. Die Antwort bleibt bis zu eine Woche auf deinem Handy. Tippst du ein Lokal an, öffnet sich deine Karten-App, dort gelten deren Regeln.</dd></div>
 <div><dt>OpenStreetMap (Karten)</dt><dd>Öffnest du eine Karte, wird der sichtbare Ausschnitt geladen. Daraus lässt sich ablesen, welche Gegend du ansiehst. <a href="https://osmfoundation.org/wiki/Privacy_Policy">Datenschutz bei OpenStreetMap</a></dd></div>
 <div><dt>Deutsche Bahn (Zugausfälle und Gründe)</dt><dd>Bekommt Bahnhof und Uhrzeit der Züge, die gerade angezeigt werden. Trägst du einen eigenen Zugang zur Bahn ein, wird auch dieser mitgeschickt. Er liegt verschlüsselt auf dem Handy.</dd></div>
 <div><dt>MVG (Störungen in München)</dt><dd>Die App lädt die ganze Liste der Meldungen, ohne Angaben zu dir oder deinen Haltestellen.</dd></div>
@@ -81,8 +83,8 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 </section>
 <section>
 <h2>Fahrt teilen</h2>
-<p>„Fahrt teilen“ öffnet das Teilen-Fenster von Android, du wählst selbst, wer den Link bekommt. Im Link stehen die Linien, Zeiten, Gleise und Haltestellen dieser Fahrt. Deine Adresse, dein Standort und dein Name stehen nicht darin, auch der Fußweg davor und danach fehlt.</p>
-<p>Diese Angaben stehen im Link hinter dem Zeichen #. Der Browser schickt diesen Teil nicht an den Server, die Seite „Geteilte Fahrt“ liest ihn nur auf dem Handy des Empfängers. Wer den Link hat, kann die Fahrt sehen. Zurücknehmen lässt er sich nicht. Für die App, mit der du ihn verschickst, gelten deren Regeln.</p>
+<p>„Fahrt teilen“ öffnet das Teilen-Fenster von Android, du wählst selbst, wer den Link bekommt. Im Link stehen Abfahrt, Dauer, Einstiegshaltestellen und die Nummern der Fahrten im Fahrplan. Deine Adresse, dein Standort und dein Name stehen nicht darin, auch der Fußweg davor und danach fehlt.</p>
+<p>Diese Angaben stehen im Link hinter dem Zeichen #. Der Browser schickt diesen Teil nicht an den Server dieser Internetseite. Die Seite „Geteilte Fahrt“ und die App fragen damit vom Gerät des Empfängers aus den Fahrplandienst Transitous nach den aktuellen Zeiten. Transitous bekommt dabei die Fahrt, die Haltestelle und die IP-Adresse des Empfängers. Wer den Link hat, kann die Fahrt sehen. Zurücknehmen lässt er sich nicht. Für die App, mit der du ihn verschickst, gelten deren Regeln.</p>
 </section>
 <section>
 <h2>Navi öffnen</h2>
@@ -103,7 +105,7 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 </section>
 <section>
 <h2>Diese Internetseite</h2>
-<p>Die Seite setzt keine Cookies, zählt keine Besucher und lädt nichts von anderen Anbietern nach. Sie liegt bei GitHub Pages. GitHub speichert dabei die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz bei GitHub</a></p>
+<p>Die Seite setzt keine Cookies, zählt keine Besucher und lädt nichts von anderen Anbietern nach. Nur „Geteilte Fahrt“ holt die Zeiten bei Transitous, wie oben beschrieben. Sie liegt bei GitHub Pages. GitHub speichert dabei die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz bei GitHub</a></p>
 </section>
 <section>
 <h2>Kontakt</h2>
