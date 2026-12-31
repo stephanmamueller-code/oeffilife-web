@@ -28,7 +28,7 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 <header><div><svg width="42" height="42" viewBox="-190 -195 380 390" aria-hidden="true"><path d="M-39,-169H39A47.5,47.5 0 0 0 39,-145H-39A47.5,47.5 0 0 0 -39,-169Z" fill="#F2C230"/><circle cx="-85" cy="-157" r="33" fill="#F2C230"/><circle cx="85" cy="-157" r="33" fill="#F2C230"/><ellipse cy="41" rx="132" ry="122" fill="none" stroke="#fff" stroke-width="54"/></svg><span>Öffi<b>Life</b></span></div></header>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="m">Für die Android-App ÖffiLife (de.stephan.oeffilife) und diese Internetseite. Stand: 30. Dezember 2026, App-Version 1.35.0</p>
+<p class="m">Für die Android-App ÖffiLife (de.stephan.oeffilife) und diese Internetseite. Stand: 31. Dezember 2026, App-Version 1.36.0</p>
 <section>
 <h2>Kurz gesagt</h2>
 <p>ÖffiLife hat keinen eigenen Server, kein Benutzerkonto, keine Werbung und keine Auswertung des Nutzungsverhaltens. Der Entwickler bekommt keine Daten von dir, außer du schickst ihm selbst eine Nachricht. Es werden keine Daten verkauft.</p>
@@ -40,6 +40,7 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 <li>dein Zuhause, deine Arbeit und eigene Orte, wenn du sie einträgst</li>
 <li>Favoriten, Favoritenstädte, zuletzt gesuchte Orte und Strecken</li>
 <li>der letzte bekannte Standort, damit Widgets wissen, ob du in einer deiner Städte bist</li>
+<li>Fahrten, mit denen du jemanden abholst oder denen du folgst, mit dem Namen, den du dazu eintippst</li>
 <li>gemerkte Fahrten, Alarme und der letzte Stand von Abfahrten und Verbindungen</li>
 <li>eigene SOS-Nummern, Einstellungen und geladene Kartenausschnitte</li>
 <li>die letzten Fehler der App, für „Problem melden“</li>
@@ -48,9 +49,9 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 </section>
 <section>
 <h2>Standort</h2>
-<p>Den Standort benutzt die App nur, wenn du ihn in Android erlaubst. Sie braucht ihn für „Nach Hause“, „Mein Standort“, „In der Nähe“, den Auto-Wechsel, die Adresse auf der SOS-Seite, den Fußweg beim Alarm und die Widgets.</p>
-<p><b>Im Hintergrund</b>, also auch bei geschlossener App, ortet ÖffiLife nur, wenn du „Immer erlauben“ gewählt hast. Dann prüfen die Widgets, ob du in einer deiner Favoritenstädte bist, und laden die passenden Fahrten. Außerdem passt sich der Alarm zum Starten an, wenn du inzwischen woanders bist. Ohne diese Erlaubnis funktioniert die App trotzdem.</p>
-<p>Für eine Suche von deinem Standort aus, für Haltestellen in deiner Nähe und für die Adresse auf der SOS-Seite wird der genaue Standort an den Fahrplandienst Transitous geschickt. Der Entwickler bekommt ihn nicht. Widgets, Alarme und „Die krieg ich!“ fragen auch bei geschlossener App nach neuen Zeiten. Die Erlaubnis kannst du jederzeit in den Android-Einstellungen zurücknehmen.</p>
+<p>Den Standort benutzt die App nur, wenn du ihn in Android erlaubst. Sie braucht ihn für „Nach Hause“, „Mein Standort“, „In der Nähe“, den Auto-Wechsel, die Adresse auf der SOS-Seite, den Fußweg beim Alarm, deinen Weg beim Abholen und die Widgets.</p>
+<p><b>Im Hintergrund</b>, also auch bei geschlossener App, ortet ÖffiLife nur, wenn du „Immer erlauben“ gewählt hast. Dann prüfen die Widgets, ob du in einer deiner Favoritenstädte bist, und laden die passenden Fahrten. Außerdem passt sich der Alarm zum Starten an, wenn du inzwischen woanders bist, und beim Abholen rechnet die App die Fahrzeit von dort neu. Ohne diese Erlaubnis funktioniert die App trotzdem.</p>
+<p>Für eine Suche von deinem Standort aus, für Haltestellen in deiner Nähe, für die Adresse auf der SOS-Seite und für deinen Weg beim Abholen wird der genaue Standort an den Fahrplandienst Transitous geschickt. Der Entwickler bekommt ihn nicht. Widgets, Alarme, „Die krieg ich!“, Abholen und Verfolgen fragen auch bei geschlossener App nach neuen Zeiten. Die Erlaubnis kannst du jederzeit in den Android-Einstellungen zurücknehmen.</p>
 </section>
 <section>
 <h2>Welche Dienste die App fragt</h2>
@@ -79,13 +80,22 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 <p>Unabhängig davon kann Android App-Daten in deinem Google-Konto sichern, wenn die Sicherung auf deinem Handy eingeschaltet ist. Das stellst du in den Android-Einstellungen unter „Sicherung“ ein.</p>
 </section>
 <section>
+<h2>Fahrt teilen</h2>
+<p>„Fahrt teilen“ öffnet das Teilen-Fenster von Android, du wählst selbst, wer den Link bekommt. Im Link stehen die Linien, Zeiten, Gleise und Haltestellen dieser Fahrt. Deine Adresse, dein Standort und dein Name stehen nicht darin, auch der Fußweg davor und danach fehlt.</p>
+<p>Diese Angaben stehen im Link hinter dem Zeichen #. Der Browser schickt diesen Teil nicht an den Server, die Seite „Geteilte Fahrt“ liest ihn nur auf dem Handy des Empfängers. Wer den Link hat, kann die Fahrt sehen. Zurücknehmen lässt er sich nicht. Für die App, mit der du ihn verschickst, gelten deren Regeln.</p>
+</section>
+<section>
+<h2>Navi öffnen</h2>
+<p>Beim Abholen startet „Navi öffnen“ die Navi-App deines Handys mit dem Bahnhof als Ziel. Dafür gelten die Regeln dieser App.</p>
+</section>
+<section>
 <h2>Problem melden</h2>
 <p>Die App verschickt nie von selbst einen Bericht. Unter „Problem melden“ siehst du den ganzen Text, bevor du ihn selbst teilst. Er enthält Angaben zu Gerät, App-Version, Einstellungen und Fehlern. Orte, Adressen und Favoriten filtert die App heraus.</p>
 </section>
 <section>
 <h2>Wie lange gespeichert wird und wie du löschst</h2>
 <p>Alles bleibt auf dem Handy, bis du es löschst. „Zuletzt gesucht“ leerst du mit einem Tipp, unter Einstellungen → App löscht „Alle Einstellungen zurücksetzen“ Favoriten, Städte, Zuhause und SOS-Nummern. Ganz weg ist alles, wenn du die App deinstallierst oder in den Android-Einstellungen ihren Speicher löschst. Eine Sicherungsdatei löschst du dort, wo du sie abgelegt hast.</p>
-<p>Beim Entwickler gibt es nichts zu löschen, weil dort nichts ankommt. Für Daten bei den genannten Diensten wende dich bitte an diese.</p>
+<p>Die App schickt dem Entwickler nichts, dort gibt es also nichts zu löschen. Hast du ihm eine E-Mail geschrieben, löscht er sie auf Wunsch. Für Daten bei den genannten Diensten wende dich bitte an diese.</p>
 </section>
 <section>
 <h2>Deine Rechte</h2>
@@ -97,7 +107,7 @@ dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--r)}dt{font-weight:7
 </section>
 <section>
 <h2>Kontakt</h2>
-<p>ÖffiLife wird von einer Privatperson entwickelt. Fragen zur App und zum Datenschutz kannst du <a href="https://github.com/stephanmamueller-code/OeffiLife/issues">hier bei GitHub stellen</a>. Dafür brauchst du ein GitHub-Konto. Fragen dort kann jeder lesen, schreib bitte nichts Privates hinein.</p>
+<p>ÖffiLife wird von einer Privatperson entwickelt. Bei Fragen zur App und zum Datenschutz schreib an <a href="mailto:stephan.ma.mueller@gmail.com?subject=%C3%96ffiLife">stephan.ma.mueller@gmail.com</a>. Das Postfach liegt bei Gmail von Google. Deine Nachricht und deine E-Mail-Adresse werden nur benutzt, um dir zu antworten. <a href="https://policies.google.com/privacy?hl=de">Datenschutz bei Google</a></p>
 </section>
 <section>
 <h2>Änderungen</h2>
